@@ -1,0 +1,6 @@
+{
+  "name": "A lantern night for you · 为你点灯",
+  "description": "A quiet 3D Lantern Festival birthday gift for Feng Meng, with procedural visuals, Web Audio guzheng music, and interactive wishes.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
